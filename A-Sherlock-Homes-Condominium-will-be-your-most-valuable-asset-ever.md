@@ -1,0 +1,9 @@
+
+Of all the assets that you build up and/or buy in your lifetime, your home is surely the most treasured and prized asset. The abode or home is the place where you go back every day to rest and relax after a tiring day at the workplace. Your residence is your personal space where you raise your kids, take care of your parents, entertain friends, and spend time post retirement. 
+
+The home provides you shelter from the inclement weather and also safeguards you from preying burglars or housebreakers. So, does it need to be stressed that you should take your time in choosing a home as you will spend a lifetime of earnings and savings to buy one? Sherlock Homes that used to be a small and close-knit family-oriented business, has expanded rapidly in the past 10 years turning into one of the most established and well-entrenched home builders in Indiana. 
+
+We owe our success and goodwill in the home construction and marketing business to specific, noteworthy aspects, including developing customized homes for different family units, energy-efficient designs, and fine-craftsmanship. We can assure that the home that you choose will be apt for yourself and your family. The moment you decide to go for a home from [Sherlock Homes](http://www.silvercreekhomesinc.com/), you can rest assured that you’re selecting an abode of unquestionable quality whose market value will hold on years to come. 
+
+Each and every home that we build and sell, are made to go through strict quality control checks all through the construction process. At the same time, the homes are an immaculate embodiment of luxury and sleekness titillating you to spend your time indoors as much as possible. On the other hand, the residences are designed ergonomically keeping energy efficiency in mind. Regardless of whether you choose a modular or manufactured home, it is guaranteed that you’re choosing peace of mind for the rest of your life.
+
